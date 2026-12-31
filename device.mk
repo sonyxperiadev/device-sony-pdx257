@@ -32,7 +32,8 @@ PRODUCT_COPY_FILES += \
 
 # NFC Configuration
 PRODUCT_COPY_FILES += \
-    $(DEVICE_PATH)/vendor/etc/libnfc-nxp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp.conf
+    $(DEVICE_PATH)/vendor/etc/libnfc-nxp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp.conf \
+    $(DEVICE_PATH)/vendor/etc/libnfc-nxp_RF.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp_RF.conf
 
 # Touch firmware
 PRODUCT_COPY_FILES += \
@@ -66,13 +67,6 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     FrameworkOverlayPDX257 \
     SystemUIOverlayPDX257
-
-# Device Init
-PRODUCT_PACKAGES += \
-    fstab.pdx257 \
-    ramdisk-fstab.pdx257 \
-    init.recovery.pdx257 \
-    init.pdx257
 
 # Telephony Packages (AOSP)
 PRODUCT_PACKAGES += \
